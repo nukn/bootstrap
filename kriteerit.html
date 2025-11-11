@@ -1,81 +1,110 @@
-
 <!DOCTYPE html>
 <html lang="fi">
 
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arviointikriteerit</title>
+
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="valikko">
-  <a href="etusivu.html">Etusivu</a> |
-  <a href="tutkinnon-muodostuminen.html">Tutkinnon muodostuminen</a> |
-  <a href="tutkinnonosat.html">Tutkinnon osat</a> |
-  <a href="osaamisen-arviointi.html">Osaamisen arviointi</a> |
-  <a href="kriteerit.html">Kriteerit</a>
-</div>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="etusivu.html">Tieto- ja viestintätekniikan perustutkinto</a>
 
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"
+        aria-controls="myNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-    
-<h1>Arviointikriteerit</h1>
+      <div class="collapse navbar-collapse" id="myNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="etusivu.html" class="nav-link">Etusivu</a></li>
+          <li class="nav-item"><a href="tutkinnon-muodostuminen.html" class="nav-link">Tutkinnon muodostuminen</a></li>
+          <li class="nav-item"><a href="tutkinnonosat.html" class="nav-link">Tutkinnon osat</a></li>
+          <li class="nav-item"><a href="osaamisen-arviointi.html" class="nav-link">Osaamisen arviointi</a></li>
+          <li class="nav-item"><a href="kriteerit.html" class="nav-link active" aria-current="page">Kriteerit</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<table>
-    <tr>
-        <td>Arvosana</td>
-        <td>Opiskelija...</td>
-    </tr>
-    <tr>
-        <td><b>Tyydyttävä 1</b></td>
-        <td>
-            toteuttaa työn ohjeiden mukaisesti<br>
-            toimii yhteistyökykyisesti<br>
-            tarvitsee joissakin tilanteissa lisäohjeita<br>
-            hyödyntää työssä tarvittavaa perustietoa<br>
-            muuttaa toimintaansa saamansa palautteen mukaisesti
-        </td>
-    </tr>
-    <tr>
-        <td><b>Tyydyttävä 2</b></td>
-        <td>
-            toteuttaa työn oma-aloitteisesti ja ohjeiden mukaisesti<br>
-            toimii yhteistyökykyisesti ja vuorovaikutteisesti<br>
-            tarvitsee vain harvoissa tilanteissa lisäohjeita<br>
-            hyödyntää työssä tarvittavaa tietoa tarkoituksenmukaisesti<br>
-            muuttaa toimintaansa saamansa palautteen ja omien havaintojen mukaisesti<br>
-        </td>
-    </tr>
-    <tr>
-        <td><b>Hyvä 3</b></td>
-        <td>toteuttaa työkokonaisuuden itsenäisesti<br>
-toimii yhteistyökykyisesti ja aloitteellisesti vuorovaikutustilanteissa<br>
-selviytyy tavanomaisista ongelmanratkaisutilanteista<br>
-hyödyntää työssä tarvittavaa tietoa monipuolisesti<br>
-arvioi suoriutumistaan realistisesti</td>
-    </tr>
-    <tr>
-        <td><b>Hyvä 4</b></td>
-        <td>
-suunnittelee ja toteuttaa työkokonaisuuden itsenäisesti<br>
-toimii yhteistyökykyisesti ja rakentavasti vuorovaikutustilanteissa<br>
-selviytyy ongelmanratkaisutilanteista hyödyntäen monipuolisia ratkaisutapoja<br>
-soveltaa työssä tarvittavaa tietoa monipuolisesti ja perustellusti<br>
-arvioi suoriutumistaan realistisesti sekä tunnistaa vahvuuksiaan ja kehittämisen kohteitaan<br>
-        </td>
-    </tr>
-    <tr>
-        <td><b>Kiitettävä 5</b></td>
-        <td>suunnittelee ja toteuttaa työkokonaisuuden itsenäisesti ottaen huomioon muut toimijat<br>
-toimii yhteistyökykyisesti ja rakentavasti haastavissakin vuorovaikutustilanteissa<br>
-arvioi suoriutumistaan realistisesti sekä tunnistaa vahvuuksiaan ja kehittämisen kohteitaan<br>
-soveltaa työssä tarvittavaa tietoa ongelmanratkaisutilanteissa monipuolisesti ja kriittisesti<br>
-arvioi suoriutumistaan realistisesti ja esittää perusteltuja ratkaisuja osaamisensa kehittämiseen<br>
-ymmärtää oman työnsä merkityksen osana laajempaa kokonaisuutta</td>
-    </tr>
+ 
+  <main class="container my-5">
+    <h1 class="mb-4">Arviointikriteerit</h1>
 
-</table>
+    <div class="table-responsive">
+      <table class="table table-bordered align-middle">
+        <thead class="table-light">
+          <tr>
+            <th>Arvosana</th>
+            <th>Opiskelija...</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Tyydyttävä 1</b></td>
+            <td>
+              toteuttaa työn ohjeiden mukaisesti<br>
+              toimii yhteistyökykyisesti<br>
+              tarvitsee joissakin tilanteissa lisäohjeita<br>
+              hyödyntää työssä tarvittavaa perustietoa<br>
+              muuttaa toimintaansa saamansa palautteen mukaisesti
+            </td>
+          </tr>
+          <tr>
+            <td><b>Tyydyttävä 2</b></td>
+            <td>
+              toteuttaa työn oma-aloitteisesti ja ohjeiden mukaisesti<br>
+              toimii yhteistyökykyisesti ja vuorovaikutteisesti<br>
+              tarvitsee vain harvoissa tilanteissa lisäohjeita<br>
+              hyödyntää työssä tarvittavaa tietoa tarkoituksenmukaisesti<br>
+              muuttaa toimintaansa saamansa palautteen ja omien havaintojen mukaisesti
+            </td>
+          </tr>
+          <tr>
+            <td><b>Hyvä 3</b></td>
+            <td>
+              toteuttaa työkokonaisuuden itsenäisesti<br>
+              toimii yhteistyökykyisesti ja aloitteellisesti vuorovaikutustilanteissa<br>
+              selviytyy tavanomaisista ongelmanratkaisutilanteista<br>
+              hyödyntää työssä tarvittavaa tietoa monipuolisesti<br>
+              arvioi suoriutumistaan realistisesti
+            </td>
+          </tr>
+          <tr>
+            <td><b>Hyvä 4</b></td>
+            <td>
+              suunnittelee ja toteuttaa työkokonaisuuden itsenäisesti<br>
+              toimii yhteistyökykyisesti ja rakentavasti vuorovaikutustilanteissa<br>
+              selviytyy ongelmanratkaisutilanteista hyödyntäen monipuolisia ratkaisutapoja<br>
+              soveltaa työssä tarvittavaa tietoa monipuolisesti ja perustellusti<br>
+              arvioi suoriutumistaan realistisesti sekä tunnistaa vahvuuksiaan ja kehittämisen kohteitaan
+            </td>
+          </tr>
+          <tr>
+            <td><b>Kiitettävä 5</b></td>
+            <td>
+              suunnittelee ja toteuttaa työkokonaisuuden itsenäisesti ottaen huomioon muut toimijat<br>
+              toimii yhteistyökykyisesti ja rakentavasti haastavissakin vuorovaikutustilanteissa<br>
+              arvioi suoriutumistaan realistisesti sekä tunnistaa vahvuuksiaan ja kehittämisen kohteitaan<br>
+              soveltaa työssä tarvittavaa tietoa ongelmanratkaisutilanteissa monipuolisesti ja kriittisesti<br>
+              esittää perusteltuja ratkaisuja osaamisensa kehittämiseen<br>
+              ymmärtää oman työnsä merkityksen osana laajempaa kokonaisuutta
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
